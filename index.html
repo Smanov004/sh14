@@ -1,0 +1,1090 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Средняя школа №14 имени Каныбека Алтыбаева в городе Ош — информация об учебном заведении, достижениях и контактах."
+    />
+    <title>СОШ №14 им. Каныбека Алтыбаева | Ош</title>
+
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap');
+
+      :root {
+        --bg0: #070a12;
+        --bg1: #0a1224;
+        --card: rgba(255, 255, 255, 0.06);
+        --card2: rgba(255, 255, 255, 0.08);
+        --text: rgba(255, 255, 255, 0.92);
+        --muted: rgba(255, 255, 255, 0.68);
+        --line: rgba(255, 255, 255, 0.14);
+        --accent: #4dd2ff;
+        --accent2: #a78bfa;
+        --good: #34d399;
+        --warn: #fbbf24;
+        --shadow: 0 18px 55px rgba(0, 0, 0, 0.45);
+        --radius: 20px;
+        --radius2: 14px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        height: 100%;
+      }
+
+      body {
+        margin: 0;
+        font-family: 'Cormorant Garamond', ui-serif, Georgia, serif;
+        color: var(--text);
+        background:
+          radial-gradient(1200px 900px at 12% 12%, rgba(77, 210, 255, 0.24), transparent 60%),
+          radial-gradient(900px 650px at 85% 20%, rgba(167, 139, 250, 0.25), transparent 55%),
+          radial-gradient(700px 550px at 30% 85%, rgba(52, 211, 153, 0.14), transparent 60%),
+          linear-gradient(180deg, var(--bg0), var(--bg1));
+        overflow-x: hidden;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .mono {
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+      }
+
+      .wrap {
+        width: min(1120px, calc(100% - 32px));
+        margin: 0 auto;
+      }
+
+      .topbar {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        backdrop-filter: blur(14px);
+        background: rgba(5, 9, 18, 0.55);
+        border-bottom: 1px solid var(--line);
+      }
+
+      .topbar-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 14px 0;
+        gap: 14px;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        min-width: 240px;
+      }
+
+      .mark {
+        width: 44px;
+        height: 44px;
+        border-radius: 14px;
+        background:
+          radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.22), transparent 40%),
+          linear-gradient(135deg, rgba(77, 210, 255, 0.85), rgba(167, 139, 250, 0.75));
+        box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35);
+        border: 1px solid rgba(255, 255, 255, 0.22);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .mark:after {
+        content: '';
+        position: absolute;
+        inset: -40%;
+        background: conic-gradient(from 210deg, rgba(255, 255, 255, 0.0), rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0));
+        animation: spin 9s linear infinite;
+        opacity: 0.6;
+      }
+
+      @keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      .brand h1 {
+        margin: 0;
+        font-size: 20px;
+        line-height: 1.12;
+        letter-spacing: 0.2px;
+      }
+
+      .brand p {
+        margin: 3px 0 0;
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      nav {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+      }
+
+      .navlink {
+        border: 1px solid transparent;
+        color: var(--muted);
+        padding: 8px 10px;
+        border-radius: 999px;
+        font-size: 14px;
+        transition: 180ms ease;
+      }
+
+      .navlink:hover,
+      .navlink:focus-visible {
+        outline: none;
+        border-color: rgba(255, 255, 255, 0.18);
+        background: rgba(255, 255, 255, 0.06);
+        color: var(--text);
+      }
+
+      .lang {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+      }
+
+      .lang button {
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        background: rgba(255, 255, 255, 0.06);
+        color: var(--text);
+        border-radius: 999px;
+        padding: 8px 10px;
+        cursor: pointer;
+        font-size: 14px;
+        transition: 160ms ease;
+      }
+
+      .lang button:hover {
+        transform: translateY(-1px);
+        border-color: rgba(255, 255, 255, 0.26);
+      }
+
+      .lang button[aria-pressed='true'] {
+        border-color: rgba(77, 210, 255, 0.7);
+        box-shadow: 0 0 0 4px rgba(77, 210, 255, 0.12);
+      }
+
+      .hero {
+        padding: 44px 0 10px;
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 18px;
+        align-items: stretch;
+      }
+
+      @media (max-width: 920px) {
+        .hero-grid {
+          grid-template-columns: 1fr;
+        }
+        .brand {
+          min-width: unset;
+        }
+      }
+
+      .hero-card {
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.04));
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: var(--radius);
+        padding: 22px;
+        box-shadow: var(--shadow);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .hero-card:before {
+        content: '';
+        position: absolute;
+        width: 720px;
+        height: 420px;
+        left: -320px;
+        top: -240px;
+        background: radial-gradient(circle at 55% 45%, rgba(77, 210, 255, 0.28), transparent 62%);
+        filter: blur(2px);
+      }
+
+      .hero-card > * {
+        position: relative;
+        z-index: 1;
+      }
+
+      .kicker {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 8px 12px;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        background: rgba(255, 255, 255, 0.05);
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      .dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 999px;
+        background: linear-gradient(135deg, var(--accent), var(--accent2));
+        box-shadow: 0 0 0 4px rgba(77, 210, 255, 0.13);
+      }
+
+      .hero h2 {
+        margin: 16px 0 10px;
+        font-size: clamp(28px, 3.8vw, 44px);
+        line-height: 1.06;
+        letter-spacing: 0.3px;
+      }
+
+      .hero p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 18px;
+        line-height: 1.55;
+      }
+
+      .cta-row {
+        margin-top: 18px;
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 11px 14px;
+        border-radius: 14px;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        background: rgba(255, 255, 255, 0.06);
+        color: var(--text);
+        cursor: pointer;
+        transition: 160ms ease;
+        font-size: 15px;
+      }
+
+      .btn:hover {
+        transform: translateY(-1px);
+        border-color: rgba(255, 255, 255, 0.28);
+      }
+
+      .btn-primary {
+        background: linear-gradient(135deg, rgba(77, 210, 255, 0.28), rgba(167, 139, 250, 0.22));
+        border-color: rgba(77, 210, 255, 0.55);
+      }
+
+      .hero-aside {
+        display: grid;
+        grid-template-rows: auto 1fr;
+        gap: 14px;
+      }
+
+      .aside-card {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: var(--radius);
+        padding: 18px;
+      }
+
+      .stat-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+        margin-top: 12px;
+      }
+
+      .stat {
+        padding: 12px;
+        border-radius: var(--radius2);
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+      }
+
+      .stat strong {
+        font-size: 20px;
+        display: block;
+        letter-spacing: 0.2px;
+      }
+
+      .stat span {
+        display: block;
+        color: var(--muted);
+        margin-top: 6px;
+        font-size: 14px;
+      }
+
+      .section {
+        padding: 34px 0;
+      }
+
+      .section h3 {
+        margin: 0 0 12px;
+        font-size: 28px;
+        letter-spacing: 0.2px;
+      }
+
+      .section p.lead {
+        margin: 0 0 18px;
+        color: var(--muted);
+        font-size: 16px;
+        line-height: 1.7;
+      }
+
+      .grid-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+      }
+
+      @media (max-width: 900px) {
+        .grid-2 {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      .card {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: var(--radius);
+        padding: 18px;
+      }
+
+      .list {
+        display: grid;
+        gap: 12px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .li {
+        display: grid;
+        grid-template-columns: 18px 1fr;
+        gap: 12px;
+        align-items: start;
+      }
+
+      .badge {
+        width: 18px;
+        height: 18px;
+        border-radius: 6px;
+        background: rgba(77, 210, 255, 0.20);
+        border: 1px solid rgba(77, 210, 255, 0.6);
+        margin-top: 4px;
+      }
+
+      .li strong {
+        display: block;
+        font-size: 16px;
+      }
+
+      .li span {
+        display: block;
+        color: var(--muted);
+        margin-top: 6px;
+        line-height: 1.6;
+        font-size: 15px;
+      }
+
+      .source {
+        margin-top: 14px;
+        padding-top: 14px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 13px;
+      }
+
+      .source a {
+        text-decoration: underline;
+        text-decoration-color: rgba(77, 210, 255, 0.5);
+        text-underline-offset: 3px;
+      }
+
+      .footer {
+        padding: 24px 0 44px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      .footer .mono {
+        color: rgba(255, 255, 255, 0.72);
+      }
+
+      .pill-row {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      .pill {
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 999px;
+        padding: 8px 10px;
+        font-size: 14px;
+        color: var(--muted);
+      }
+
+      .map {
+        width: 100%;
+        height: 260px;
+        border: 0;
+        border-radius: var(--radius2);
+        background: rgba(255, 255, 255, 0.04);
+      }
+
+      .form {
+        display: grid;
+        gap: 10px;
+      }
+
+      .field {
+        display: grid;
+        gap: 6px;
+      }
+
+      label {
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      input,
+      textarea {
+        background: rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        border-radius: 14px;
+        padding: 12px 12px;
+        color: var(--text);
+        font-size: 16px;
+        outline: none;
+      }
+
+      input:focus,
+      textarea:focus {
+        border-color: rgba(77, 210, 255, 0.6);
+        box-shadow: 0 0 0 4px rgba(77, 210, 255, 0.12);
+      }
+
+      textarea {
+        min-height: 110px;
+        resize: vertical;
+      }
+
+      .note {
+        font-size: 13px;
+        color: rgba(255, 255, 255, 0.6);
+        line-height: 1.5;
+      }
+
+      .hidden {
+        display: none !important;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="topbar" role="banner">
+      <div class="wrap topbar-inner">
+        <div class="brand" aria-label="Школа">
+          <div class="mark" aria-hidden="true"></div>
+          <div>
+            <h1 id="brandTitle">СОШ №14 им. Каныбека Алтыбаева</h1>
+            <p id="brandSubtitle">г. Ош, Кыргызская Республика</p>
+          </div>
+        </div>
+
+        <nav aria-label="Навигация">
+          <a class="navlink" href="#about" data-i18n="aboutNav">О школе</a>
+          <a class="navlink" href="#achievements" data-i18n="achNav">Достижения</a>
+          <a class="navlink" href="#history" data-i18n="histNav">Коротко о школе</a>
+          <a class="navlink" href="#contacts" data-i18n="contactsNav">Контакты</a>
+          <div class="lang" role="group" aria-label="Язык">
+            <button type="button" id="langRu" aria-pressed="true">RU</button>
+            <button type="button" id="langKg" aria-pressed="false">KG</button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div class="hero-card">
+            <div class="kicker mono">
+              <span class="dot" aria-hidden="true"></span>
+              <span id="kickerText">Учимся. Достигаем. Вдохновляем.</span>
+            </div>
+            <h2 id="heroTitle">
+              Средняя школа №14 имени Каныбека Алтыбаева
+            </h2>
+            <p id="heroText">
+              <span id="heroTextRU">
+                Официальная страница для информации о школе, её возможностях и публичных данных.
+              </span>
+              <span class="hidden" id="heroTextKG">
+                Төмөндө мектеп жөнүндө, мүмкүнчүлүктөр жана ачык маалыматтар көрсөтүлөт.
+              </span>
+            </p>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="#achievements">
+                <span data-i18n="ctaAchievements">Смотреть достижения</span>
+                <span aria-hidden="true">→</span>
+              </a>
+              <a class="btn" href="#contacts">
+                <span data-i18n="ctaContacts">Связаться с нами</span>
+                <span aria-hidden="true">✉</span>
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero-aside">
+            <div class="aside-card">
+              <div class="mono" style="color: var(--muted); font-size: 14px;" data-i18n="asideTitle">
+                Актуальные данные (по открытым источникам)
+              </div>
+              <div class="stat-grid">
+                <div class="stat">
+                  <strong id="statStudents">2780</strong>
+                  <span data-i18n="statStudentsLabel">учащихся</span>
+                </div>
+                <div class="stat">
+                  <strong id="statStaff">147</strong>
+                  <span data-i18n="statStaffLabel">работников</span>
+                </div>
+                <div class="stat">
+                  <strong id="statAtt">99%</strong>
+                  <span data-i18n="statAttLabel">посещаемость</span>
+                </div>
+                <div class="stat">
+                  <strong id="statMeals">3×</strong>
+                  <span data-i18n="statMealsLabel">горячее питание/нед.</span>
+                </div>
+              </div>
+
+              <div class="source">
+                Источник:
+                <a
+                  href="https://public.edu.gov.kg/src/institutions/onlyinstitutions.phtml?id=7585&type=doo"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  public.edu.gov.kg
+                </a>
+                <div class="note" style="margin-top: 6px;">
+                  Данные могут обновляться; для точных “побед учеников” нужны публикации/документы школы.
+                </div>
+              </div>
+            </div>
+            <div class="aside-card">
+              <div class="mono" style="color: var(--muted); font-size: 14px;" data-i18n="asideQuick">
+                Быстрые факты
+              </div>
+              <div class="pill-row" style="margin-top: 12px;">
+                <div class="pill" data-i18n="pillAddress">Ул. Кулатова, Ош</div>
+                <div class="pill" data-i18n="pillDirector">Директор: Матанова Д. Б.</div>
+                <div class="pill" data-i18n="pillWfp">ВПП ООН: питание</div>
+              </div>
+              <p class="note" style="margin-top: 12px;">
+                Если пришлёте списки победителей, грамоты или фото — добавим “Достижения школьников” отдельным блоком.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="wrap">
+          <h3 data-i18n="aboutTitle">О школе</h3>
+          <p class="lead" id="aboutLead">
+            Это сайт-страница для школы имени Каныбека Алтыбаева №14 в городе Ош.
+            Разделы можно расширять: новости, фотогалерея, публикации и достижения.
+          </p>
+          <div class="grid-2">
+            <div class="card">
+              <div class="mono" style="color: var(--muted); font-size: 14px;" data-i18n="cardAboutFacts">
+                Основная информация
+              </div>
+              <ul class="list" style="margin-top: 12px;">
+                <li class="li">
+                  <div class="badge" aria-hidden="true"></div>
+                  <div>
+                    <strong data-i18n="factName">Название</strong>
+                    <span>Средняя школа №14 имени Каныбека Алтыбаева</span>
+                  </div>
+                </li>
+                <li class="li">
+                  <div class="badge" aria-hidden="true"></div>
+                  <div>
+                    <strong data-i18n="factLocation">Локация</strong>
+                    <span>Кыргызская Республика, город Ош, улица Кулатова</span>
+                  </div>
+                </li>
+                <li class="li">
+                  <div class="badge" aria-hidden="true"></div>
+                  <div>
+                    <strong data-i18n="factDirector">Руководитель</strong>
+                    <span>Матанова Дильбар Базарбаевна</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <div class="mono" style="color: var(--muted); font-size: 14px;" data-i18n="cardMeal">
+                Организация питания
+              </div>
+              <p style="margin: 12px 0 0; color: var(--muted); line-height: 1.7; font-size: 16px;">
+                Горячее питание предоставляется <strong>3 раза в неделю</strong>. Также школа участвует в программе оптимизации питания
+                <strong>ВПП ООН</strong>.
+              </p>
+              <div class="source">
+                Подтверждение:
+                <a
+                  href="https://public.edu.gov.kg/src/institutions/onlyinstitutions.phtml?id=7585&type=doo"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  карточка учреждения
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="achievements" class="section">
+        <div class="wrap">
+          <h3 data-i18n="achTitle">Достижения</h3>
+          <p class="lead" id="achLead">
+            Ниже — то, что удалось подтвердить по открытым источникам. Раздел “Достижения школьников” будет расширяться по вашим публикациям.
+          </p>
+
+          <div class="grid-2">
+            <div class="card">
+              <div class="mono" style="color: var(--muted); font-size: 14px;" data-i18n="schoolAchievements">
+                Достижения школы (по открытым данным)
+              </div>
+              <ul class="list" style="margin-top: 12px;">
+                <li class="li">
+                  <div class="badge" aria-hidden="true"></div>
+                  <div>
+                    <strong>Высокая посещаемость</strong>
+                    <span>Посещаемость: <span class="mono">99%</span> (по данным портала).</span>
+                  </div>
+                </li>
+                <li class="li">
+                  <div class="badge" aria-hidden="true"></div>
+                  <div>
+                    <strong>Социальная поддержка</strong>
+                    <span>Питание организовано <span class="mono">3</span> раза в неделю, участие в программе ВПП ООН.</span>
+                  </div>
+                </li>
+                <li class="li">
+                  <div class="badge" aria-hidden="true"></div>
+                  <div>
+                    <strong>Достаточные кадровые и образовательные ресурсы</strong>
+                    <span>147 работников, из них 81 педагог с высшим образованием (по данным портала).</span>
+                  </div>
+                </li>
+              </ul>
+              <div class="source">
+                Источник:
+                <a
+                  href="https://public.edu.gov.kg/src/institutions/onlyinstitutions.phtml?id=7585&type=doo"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  public.edu.gov.kg
+                </a>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="mono" style="color: var(--muted); font-size: 14px;" data-i18n="studentsAchievements">
+                Достижения школьников
+              </div>
+              <ul class="list" style="margin-top: 12px;">
+                <li class="li">
+                  <div class="badge" aria-hidden="true"></div>
+                  <div>
+                    <strong>Международный конкурс</strong>
+                    <span>
+                      Ученики школы участвуют и побеждают в престижных образовательных мероприятиях, включая международный конкурс
+                      «Русский язык в СНГ - новые горизонты» (по предоставленной информации).
+                    </span>
+                  </div>
+                </li>
+                <li class="li">
+                  <div class="badge" aria-hidden="true"></div>
+                  <div>
+                    <strong>Внеклассная работа</strong>
+                    <span>
+                      На базе школы проводятся образовательные семинары и мастер-классы (например, по изучению традиций),
+                      что способствует культурному воспитанию учащихся (по предоставленной информации).
+                    </span>
+                  </div>
+                </li>
+                <li class="li">
+                  <div class="badge" aria-hidden="true"></div>
+                  <div>
+                    <strong>Поддержка за достижения</strong>
+                    <span>
+                      Школа получает материально-техническую поддержку (например, интерактивные доски от мэрии Оша)
+                      благодаря результатам в обучении (по предоставленной информации).
+                    </span>
+                  </div>
+                </li>
+                <li class="li">
+                  <div class="badge" aria-hidden="true"></div>
+                  <div>
+                    <strong>Победа по английскому</strong>
+                    <span>
+                      Ученик 11 класса <span class="mono">Парпиев Кылыч</span> выиграл Республиканскую олимпиаду по английскому языку в 2022 году
+                      (по предоставленной информации).
+                    </span>
+                  </div>
+                </li>
+              </ul>
+
+              <div style="margin-top: 12px;" class="note">
+                Если дадите ссылку на новость/пост или фото грамоты, я добавлю “Источник” и помечу пункты как подтвержденные.
+              </div>
+              <div class="source">
+                Самая актуальная информация обычно публикуется в Instagram:
+                <a href="https://www.instagram.com/altybaevschool/" target="_blank" rel="noreferrer">@altybaevschool</a>
+                и <a href="https://www.instagram.com/kanybek_altybaev/" target="_blank" rel="noreferrer">@kanybek_altybaev</a>.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="history" class="section">
+        <div class="wrap">
+          <h3 data-i18n="historyTitle">Коротко о школе</h3>
+          <p class="lead" id="historyLead">
+            Текст можно заменить: здесь будет история школы, традиции, направления и ключевые события.
+          </p>
+          <div class="grid-2">
+            <div class="card">
+              <div class="mono" style="color: var(--muted); font-size: 14px;" data-i18n="histItem1">
+                Миссия
+              </div>
+              <p style="margin: 12px 0 0; color: var(--muted); line-height: 1.75; font-size: 16px;">
+                Воспитывать ответственное поколение, развивать интерес к науке и поддерживать учеников в достижении целей.
+              </p>
+              <div class="source">
+                Можно добавить: кружки, секции, элективы.
+              </div>
+            </div>
+            <div class="card">
+              <div class="mono" style="color: var(--muted); font-size: 14px;" data-i18n="histItem2">
+                Направления
+              </div>
+              <div class="pill-row" style="margin-top: 12px;">
+                <div class="pill">Академические предметы</div>
+                <div class="pill">Спорт и здоровье</div>
+                <div class="pill">Творчество</div>
+                <div class="pill">Проекты и конференции</div>
+              </div>
+              <p class="note" style="margin-top: 12px;">
+                Если у вас есть фото мероприятий, можно подключить фотогалерею.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacts" class="section">
+        <div class="wrap">
+          <h3 data-i18n="contactsTitle">Контакты</h3>
+          <p class="lead" id="contactsLead">
+            Для связи с администрацией используйте телефон или напишите на e-mail. Этот блок можно дополнить актуальными реквизитами.
+          </p>
+
+          <div class="grid-2">
+            <div class="card">
+              <div class="mono" style="color: var(--muted); font-size: 14px;" data-i18n="contactCardTitle">
+                Адрес и связь
+              </div>
+              <ul class="list" style="margin-top: 12px;">
+                <li class="li">
+                  <div class="badge" aria-hidden="true"></div>
+                  <div>
+                    <strong>Адрес</strong>
+                    <span>Кыргызская Республика, г. Ош, ул. Кулатова</span>
+                  </div>
+                </li>
+                <li class="li">
+                  <div class="badge" aria-hidden="true"></div>
+                  <div>
+                    <strong>Телефон</strong>
+                    <span class="mono">0558960151</span>
+                  </div>
+                </li>
+                <li class="li">
+                  <div class="badge" aria-hidden="true"></div>
+                  <div>
+                    <strong>E-mail</strong>
+                    <span>school14@your-domain.kg (замените на реальный адрес)</span>
+                  </div>
+                </li>
+                <li class="li">
+                  <div class="badge" aria-hidden="true"></div>
+                  <div>
+                    <strong>Социальные сети</strong>
+                    <span>
+                      <a href="https://www.instagram.com/altybaevschool/" target="_blank" rel="noreferrer">
+                        @altybaevschool
+                      </a>
+                      <span aria-hidden="true"> · </span>
+                      <a href="https://www.instagram.com/kanybek_altybaev/" target="_blank" rel="noreferrer">
+                        @kanybek_altybaev
+                      </a>
+                    </span>
+                  </div>
+                </li>
+              </ul>
+
+              <div style="margin-top: 14px;">
+                <div class="mono" style="color: var(--muted); font-size: 14px;" data-i18n="mapLabel">
+                  Карта
+                </div>
+                <iframe
+                  class="map"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  title="Карта (поиск по улице Кулатова, Ош)"
+                  src="https://www.openstreetmap.org/export/embed.html?bbox=72.78%2C40.52%2C72.95%2C40.66&layer=mapnik&marker=40.59%2C72.86"
+                ></iframe>
+                <div class="note" style="margin-top: 8px;">
+                  Точная точка зависит от координат школы. Если дадите координаты — подставлю.
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="mono" style="color: var(--muted); font-size: 14px;" data-i18n="formTitle">
+                Написать администрации
+              </div>
+              <form class="form" onsubmit="return onSubmitContact(event);" aria-label="Форма обратной связи">
+                <div class="field">
+                  <label for="name" data-i18n="labelName">Ваше имя</label>
+                  <input id="name" name="name" type="text" autocomplete="name" required />
+                </div>
+                <div class="field">
+                  <label for="email" data-i18n="labelEmail">E-mail (для ответа)</label>
+                  <input id="email" name="email" type="email" autocomplete="email" required />
+                </div>
+                <div class="field">
+                  <label for="msg" data-i18n="labelMessage">Сообщение</label>
+                  <textarea id="msg" name="msg" required></textarea>
+                </div>
+                <div class="note" data-i18n="formNote">
+                  На локальном сайте форма откроет почтовый клиент через `mailto:`. Для полноценного сайта можно подключить backend.
+                </div>
+                <button class="btn btn-primary" type="submit" style="width: 100%; margin-top: 8px;">
+                  <span data-i18n="sendBtn">Отправить</span>
+                  <span aria-hidden="true">↗</span>
+                </button>
+              </form>
+              <div class="source" id="formStatus" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="footer">
+        <div class="wrap">
+          <div class="mono">school14-altybayev-osh</div>
+          <div style="margin-top: 8px;">
+            © <span id="year"></span> — макет сайта. Для запуска на домене и добавления новостей напишите, и я донастрою.
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script>
+      const dict = {
+        ru: {
+          aboutNav: 'О школе',
+          achNav: 'Достижения',
+          histNav: 'Коротко о школе',
+          contactsNav: 'Контакты',
+          kickerText: 'Учимся. Достигаем. Вдохновляем.',
+          heroTitle: 'Средняя школа №14 имени Каныбека Алтыбаева',
+          ctaAchievements: 'Смотреть достижения',
+          ctaContacts: 'Связаться с нами',
+          asideTitle: 'Актуальные данные (по открытым источникам)',
+          statStudentsLabel: 'учащихся',
+          statStaffLabel: 'работников',
+          statAttLabel: 'посещаемость',
+          statMealsLabel: 'горячее питание/нед.',
+          asideQuick: 'Быстрые факты',
+          pillAddress: 'Ул. Кулатова, Ош',
+          pillDirector: 'Директор: Матанова Д. Б.',
+          pillWfp: 'ВПП ООН: питание',
+          aboutTitle: 'О школе',
+          aboutLead:
+            'Это сайт-страница для школы имени Каныбека Алтыбаева №14 в городе Ош. Разделы можно расширять: новости, фотогалерея, публикации и достижения.',
+          cardAboutFacts: 'Основная информация',
+          cardMeal: 'Организация питания',
+          factName: 'Название',
+          factLocation: 'Локация',
+          factDirector: 'Руководитель',
+          achTitle: 'Достижения',
+          achLead:
+            'Ниже — то, что удалось подтвердить по открытым источникам. Раздел “Достижения школьников” будет расширяться по вашим публикациям.',
+          schoolAchievements: 'Достижения школы (по открытым данным)',
+          studentsAchievements: 'Достижения школьников',
+          historyTitle: 'Коротко о школе',
+          historyLead: 'Текст можно заменить: здесь будет история школы, традиции, направления и ключевые события.',
+          histItem1: 'Миссия',
+          histItem2: 'Направления',
+          contactsTitle: 'Контакты',
+          contactsLead:
+            'Для связи с администрацией используйте телефон или напишите на e-mail. Этот блок можно дополнить актуальными реквизитами.',
+          contactCardTitle: 'Адрес и связь',
+          mapLabel: 'Карта',
+          formTitle: 'Написать администрации',
+          labelName: 'Ваше имя',
+          labelEmail: 'E-mail (для ответа)',
+          labelMessage: 'Сообщение',
+          formNote:
+            'На локальном сайте форма откроет почтовый клиент через `mailto:`. Для полноценного сайта можно подключить backend.',
+          sendBtn: 'Отправить',
+          formStatus: ''
+        },
+        kg: {
+          aboutNav: 'Мектеп жөнүндө',
+          achNav: 'Жетишкендиктер',
+          histNav: 'Кыскача',
+          contactsNav: 'Байланыш',
+          kickerText: 'Окуйбуз. Жетишебиз. Илхам алабыз.',
+          heroTitle: 'Каныбек Алтыбаев атындагы №14 орто мектеби',
+          ctaAchievements: 'Жетишкендиктерди көрүү',
+          ctaContacts: 'Биз менен байланышыңыз',
+          asideTitle: 'Ачык булактар боюнча маалымат',
+          statStudentsLabel: 'окуучулар',
+          statStaffLabel: 'кызматкерлер',
+          statAttLabel: 'катышуу',
+          statMealsLabel: 'ысык тамак/жума',
+          asideQuick: 'Кыска маалымат',
+          pillAddress: 'Кулатова көч., Ош',
+          pillDirector: 'Директор: Матанова Д. Б.',
+          pillWfp: 'БУУ ДББК: тамактануу',
+          aboutTitle: 'Мектеп жөнүндө',
+          aboutLead:
+            'Бул барак Каныбек Алтыбаев атындагы №14 мектеп үчүн (Ош). Бөлүмдөрдү кеңейтүүгө болот: жаңылыктар, фото, басылмалар жана жетишкендиктер.',
+          cardAboutFacts: 'Негизги маалымат',
+          cardMeal: 'Тамак уюштуруу',
+          factName: 'Аты',
+          factLocation: 'Жайгашкан жери',
+          factDirector: 'Жетекчи',
+          achTitle: 'Жетишкендиктер',
+          achLead:
+            'Төмөндө ачык булактардан тастыкталган маалыматтар берилди. “Окуучулардын жетишкендиктери” сиздин материалдар менен кеңейтилип турат.',
+          schoolAchievements: 'Мектептин жетишкендиктери (ачык маалымат)',
+          studentsAchievements: 'Окуучулардын жетишкендиктери',
+          historyTitle: 'Кыскача',
+          historyLead: 'Текстти өзгөртсө болот: бул жерде мектеп тарыхы, салттар, багыттар жана негизги окуялар болот.',
+          histItem1: 'Максат',
+          histItem2: 'Багыттар',
+          contactsTitle: 'Байланыш',
+          contactsLead:
+            'Администрацияга телефон аркылуу же e-mail менен жазсаңыз болот. Бул блокту так реквизиттер менен толтурса болот.',
+          contactCardTitle: 'Дарек жана байланыш',
+          mapLabel: 'Карта',
+          formTitle: 'Администрацияга билдирүү',
+          labelName: 'Атыңыз',
+          labelEmail: 'E-mail (жооп үчүн)',
+          labelMessage: 'Билдирүү',
+          formNote:
+            'Локалдуу сайтта форма `mailto:` аркылуу почта кардарын ачат. Толук сайт үчүн backend кошууга болот.',
+          sendBtn: 'Жөнөтүү',
+          formStatus: ''
+        }
+      };
+
+      function setLang(lang) {
+        const root = document.documentElement;
+        const pressedRu = lang === 'ru';
+        document.getElementById('langRu').setAttribute('aria-pressed', pressedRu ? 'true' : 'false');
+        document.getElementById('langKg').setAttribute('aria-pressed', pressedRu ? 'false' : 'true');
+
+        root.lang = lang;
+
+        const entries = dict[lang];
+        document.getElementById('brandTitle').textContent = lang === 'ru' ? 'СОШ №14 им. Каныбека Алтыбаева' : 'Каныбек Алтыбаев атындагы №14 мектеп';
+        document.getElementById('brandSubtitle').textContent = lang === 'ru' ? 'г. Ош, Кыргызская Республика' : 'Ош шаары, Кыргыз Республикасы';
+
+        document.getElementById('kickerText').textContent = entries.kickerText;
+        document.getElementById('heroTitle').textContent = entries.heroTitle;
+
+        document.querySelectorAll('[data-i18n]').forEach((el) => {
+          const key = el.getAttribute('data-i18n');
+          if (entries[key]) el.textContent = entries[key];
+        });
+
+        // Switch RU/KG in hero paragraph
+        const heroKG = document.getElementById('heroTextKG');
+        const heroRU = document.getElementById('heroTextRU');
+        if (heroKG) heroKG.classList.toggle('hidden', lang !== 'kg');
+        if (heroRU) heroRU.classList.toggle('hidden', lang !== 'ru');
+
+        // Update translated lead paragraphs
+        document.getElementById('aboutLead').textContent = entries.aboutLead;
+        document.getElementById('achLead').textContent = entries.achLead;
+        document.getElementById('historyLead').textContent = entries.historyLead;
+        document.getElementById('contactsLead').textContent = entries.contactsLead;
+
+        const status = document.getElementById('formStatus');
+        if (status) status.textContent = '';
+      }
+
+      document.getElementById('langRu').addEventListener('click', () => setLang('ru'));
+      document.getElementById('langKg').addEventListener('click', () => setLang('kg'));
+
+      function onSubmitContact(e) {
+        e.preventDefault();
+        const name = document.getElementById('name').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const msg = document.getElementById('msg').value.trim();
+
+        const to = 'school14@your-domain.kg'; // Replace with real school email.
+        const subject = encodeURIComponent('Сообщение с сайта школы');
+        const body = encodeURIComponent(`Имя: ${name}\nE-mail: ${email}\n\nСообщение:\n${msg}`);
+
+        const link = `mailto:${to}?subject=${subject}&body=${body}`;
+        window.location.href = link;
+        const status = document.getElementById('formStatus');
+        if (status) status.textContent = 'Открываем почту...';
+        return false;
+      }
+
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
+
